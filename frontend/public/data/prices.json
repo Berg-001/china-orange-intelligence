@@ -1,6 +1,56 @@
 {
-  "generatedAt": "2026-12-18T13:33:36.431459+00:00",
+  "generatedAt": "2026-12-24T14:35:36.451207+00:00",
   "content": [
+    {
+      "id": "22c06c6b324e774cd882b995f29dbe3f",
+      "country": "CN",
+      "city": null,
+      "market": "China national factory-gate aggregate",
+      "product": "NFC",
+      "productNameOriginal": "国内非浓缩还原橙汁",
+      "specification": "Domestic factory-gate aggregate",
+      "category": "INDUSTRY",
+      "originalPrice": 6381.7,
+      "originalCurrency": "CNY",
+      "originalUnit": "tonne",
+      "pricePerKg": 6.3817,
+      "priceUsd": 0.952061,
+      "priceBrl": 5.381046,
+      "priceCny": 6.3817,
+      "fxSource": "ECB_EXR_REFERENCE",
+      "fxReferenceDate": "2026-12-23",
+      "source": "Xinhua Index / Chongqing Three Gorges Citrus Trading Center",
+      "url": "https://indices.cnfin.com/jgzs/wenzixiangqingye/detail/20261224/4513446_1.html",
+      "confidenceScore": 80,
+      "referenceDate": "2026-12-24",
+      "collectionTime": "2026-12-24T14:35:31.717434+00:00",
+      "consensus": false
+    },
+    {
+      "id": "7cfc9c72c87082f11291383e4bb49226",
+      "country": "CN",
+      "city": null,
+      "market": "China national factory-gate aggregate",
+      "product": "FCOJ",
+      "productNameOriginal": "国内冷冻浓缩橙汁",
+      "specification": "Domestic factory-gate aggregate",
+      "category": "INDUSTRY",
+      "originalPrice": 21474.12,
+      "originalCurrency": "CNY",
+      "originalUnit": "tonne",
+      "pricePerKg": 21.47412,
+      "priceUsd": 3.203642,
+      "priceBrl": 18.106966,
+      "priceCny": 21.47412,
+      "fxSource": "ECB_EXR_REFERENCE",
+      "fxReferenceDate": "2026-12-23",
+      "source": "Xinhua Index / Chongqing Three Gorges Citrus Trading Center",
+      "url": "https://indices.cnfin.com/jgzs/wenzixiangqingye/detail/20261224/4513446_1.html",
+      "confidenceScore": 80,
+      "referenceDate": "2026-12-24",
+      "collectionTime": "2026-12-24T14:35:31.717434+00:00",
+      "consensus": false
+    },
     {
       "id": "099dcb182fababa5e8e306f3e84e21a6",
       "country": "CN",
@@ -1052,5 +1102,5 @@
       "consensus": false
     }
   ],
-  "totalElements": 42
+  "totalElements": 44
 }
